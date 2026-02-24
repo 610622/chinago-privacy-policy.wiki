@@ -18,8 +18,3 @@ For privacy-related questions, please contact: 411962787@qq.com
 
 6. Policy Changes
 We may update this privacy policy from time to time. Continued use of the app constitutes acceptance of the updated policy.
-
-China Go 隐私政策
-最后更新：2025年2月
-
-本应用不收集、存储或传输您的个人身份信息。如有问题请联系：411962787@qq.com
